@@ -19,13 +19,14 @@ git clone https://github.com/Bluetwinklez/Server-manage-discord-bot.git
 cd Server-manage-discord-bot
 npm ci
 npm run setup
+npm run deploy -- --dry-run  # Validate command definitions without contacting Discord
 npm run deploy
 npm start
 ```
 
-The setup wizard writes `.env`. Alternatively, copy `.env.example` to `.env`, then set `DISCORD_TOKEN` and `CLIENT_ID`. Set `GUILD_ID` for quick registration in one development server; omit it for global command registration. Invite the bot using the `bot` and `applications.commands` scopes. Enable the privileged intents required by your selected features in the Developer Portal. Grant only the permissions those features need.
+The setup wizard writes `.env`. Alternatively, copy `.env.example` to `.env`, then set `DISCORD_TOKEN` and `CLIENT_ID`. Set `GUILD_ID` to register only in that development server; omit it for global command registration. Invite the bot using the `bot` and `applications.commands` scopes. Enable the privileged intents required by your selected features in the Developer Portal. Grant only the permissions those features need.
 
-`npm run deploy` registers slash commands; `npm start` connects the bot. Repeat deployment after changing command definitions. Never publish `.env`, bot tokens, provider keys, or runtime databases.
+`npm run deploy` replaces the slash command list at the selected scope only. Use the dry run first; registration stops if a command fails to load. `npm start` connects the bot. If you previously registered the same commands globally and in a guild, this does not clear the other scope. Repeat deployment after changing command definitions. Never publish `.env`, bot tokens, provider keys, or runtime databases.
 
 ## Features
 
