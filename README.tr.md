@@ -1,8 +1,8 @@
 # 🤖 Xavier — Çok İşlevli Discord Botu
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![CI](https://github.com/Bluetwinklez/xavier-discord-bot-/actions/workflows/ci.yml/badge.svg)](https://github.com/Bluetwinklez/xavier-discord-bot-/actions/workflows/ci.yml)
-[![Node.js](https://img.shields.io/badge/Node.js-v18%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org)
+[![CI](https://github.com/Bluetwinklez/Server-manage-discord-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/Bluetwinklez/Server-manage-discord-bot/actions/workflows/ci.yml)
+[![Node.js](https://img.shields.io/badge/Node.js-v22.12%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org)
 [![discord.js](https://img.shields.io/badge/discord.js-v14-5865F2?logo=discord&logoColor=white)](https://discord.js.org)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
@@ -11,6 +11,8 @@ Discord.js v14 üzerine kurulu, **100 slash komutlu**, tamamen Türkçe bir topl
 > Bu proje kişisel/topluluk kullanımı için geliştirildi. Kodu inceleyip kendi sunucun için kurabilir, dallandırabilir veya üstüne yeni özellik ekleyebilirsin — aşağıda [Katkıda Bulunma / Bota Yeni Özellik Ekleme](#-katkıda-bulunma--bota-yeni-özellik-ekleme) bölümünde mimari buna nasıl izin verdiği anlatılıyor.
 
 ---
+
+`npm run deploy` yalnızca seçilen kapsamdaki komutları değiştirir: `GUILD_ID` varsa o sunucu, yoksa global. Bozuk bir komut varsa hiçbir kayıt isteği gönderilmez.
 
 ## 📚 İçindekiler
 
@@ -78,7 +80,7 @@ Müzik sistemini ana bottan bağımsız çalıştırmak istersen (böylece ana b
 **En kolay yol — kurulum sihirbazı:**
 
 ```bash
-npm install
+npm ci
 npm run setup
 ```
 
