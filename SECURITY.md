@@ -6,7 +6,7 @@ Lütfen **public bir Issue açma**. Discord bot token'ları, AI sağlayıcı ana
 
 Bunun yerine:
 
-1. GitHub'ın [private vulnerability reporting](https://github.com/Bluetwinklez/xavier-discord-bot-/security/advisories/new) özelliğini kullanarak bildir, **veya**
+1. GitHub'ın [private vulnerability reporting](https://github.com/Bluetwinklez/Server-manage-discord-bot/security/advisories/new) özelliğini kullanarak bildir, **veya**
 2. Repo sahibine GitHub üzerinden özel mesaj gönder.
 
 Bildiriminde şunları belirt: açığın ne olduğu, nasıl tetiklendiği (mümkünse adım adım), ve etkisinin ne olabileceği (ör. token sızıntısı, yetkisiz komut çalıştırma, veri kaybı).

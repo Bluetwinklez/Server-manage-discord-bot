@@ -5,21 +5,21 @@ Bu projeye katkı yapmak istediğin için teşekkürler! Bot kolayca genişletil
 ## Hızlı Başlangıç
 
 ```bash
-git clone https://github.com/Bluetwinklez/xavier-discord-bot-.git
-cd xavier-discord-bot-
+git clone https://github.com/Bluetwinklez/Server-manage-discord-bot.git
+cd Server-manage-discord-bot
 npm install
 npm run setup    # .env dosyanı interaktif olarak oluşturur
 npm test         # değişiklik yapmadan önce testlerin geçtiğini doğrula
 npm run deploy && npm start
 ```
 
-Detaylı kurulum adımları için [README.md](README.md#-kurulum) dosyasına bak.
+Detaylı kurulum adımları için [README.tr.md](README.tr.md#-kurulum) dosyasına bak.
 
 ## Nasıl katkı yapılır
 
 1. Bu depoyu fork'la.
 2. Değişikliğin için yeni bir branch aç (`git checkout -b ozellik/kisa-aciklama`).
-3. Değişikliğini yap. Yeni bir slash komutu, olay dinleyicisi veya AI eylemi eklemenin tam adımları için [README.md'deki "Katkıda Bulunma / Bota Yeni Özellik Ekleme"](README.md#-katkıda-bulunma--bota-yeni-özellik-ekleme) bölümüne bak.
+3. Değişikliğini yap. Yeni bir slash komutu, olay dinleyicisi veya AI eylemi eklemenin tam adımları için [README.tr.md'deki "Katkıda Bulunma / Bota Yeni Özellik Ekleme"](README.tr.md#-katkıda-bulunma--bota-yeni-özellik-ekleme) bölümüne bak.
 4. Mümkünse saf mantık (manager dosyaları) için test ekle — `test/` altındaki mevcut dosyalar örnek alınabilir. `npm test` gerçek `data/` klasörüne asla dokunmaz.
 5. `npm test` ve gözle `node --check <değiştirdiğin dosya>` ile değişikliğini doğrula.
 6. Pull request aç. GitHub Actions otomatik olarak syntax kontrolü + testleri çalıştıracak.
@@ -34,7 +34,7 @@ Detaylı kurulum adımları için [README.md](README.md#-kurulum) dosyasına bak
 
 ## Bug bildirme / özellik isteği
 
-[Issues](https://github.com/Bluetwinklez/xavier-discord-bot-/issues) sekmesinden şablonlardan birini kullanarak aç. Bug bildiriminde ne yapmaya çalıştığını, ne beklediğini ve gerçekte ne olduğunu (varsa hata logu ile) yazman çözümü çok hızlandırır.
+[Issues](https://github.com/Bluetwinklez/Server-manage-discord-bot/issues) sekmesinden şablonlardan birini kullanarak aç. Bug bildiriminde ne yapmaya çalıştığını, ne beklediğini ve gerçekte ne olduğunu (varsa hata logu ile) yazman çözümü çok hızlandırır.
 
 ## Davranış Kuralları
 
