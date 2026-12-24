@@ -1,8 +1,8 @@
 # 🤖 Xavier — Çok İşlevli Discord Botu
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![CI](https://github.com/Bluetwinklez/xavier-discord-bot-/actions/workflows/ci.yml/badge.svg)](https://github.com/Bluetwinklez/xavier-discord-bot-/actions/workflows/ci.yml)
-[![Node.js](https://img.shields.io/badge/Node.js-v18%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org)
+[![CI](https://github.com/Bluetwinklez/Server-manage-discord-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/Bluetwinklez/Server-manage-discord-bot/actions/workflows/ci.yml)
+[![Node.js](https://img.shields.io/badge/Node.js-v22.12%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org)
 [![discord.js](https://img.shields.io/badge/discord.js-v14-5865F2?logo=discord&logoColor=white)](https://discord.js.org)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
@@ -47,7 +47,7 @@ Discord.js v14 üzerine kurulu, **100 slash komutlu**, tamamen Türkçe bir topl
 
 ## 📋 Gereksinimler
 
-- **Node.js** v18 veya üstü (test edilen sürüm: v24)
+- **Node.js** v22.12.0 veya üstü (CI v24 kullanır; ses kütüphanesi bu alt sınırı ister)
 - **Discord Developer Portal** hesabı
 - (Opsiyonel) **Fish Audio API anahtarı** — en iyi TTS kalitesi için (yoksa ücretsiz Edge TTS otomatik devreye girer)
 - (Opsiyonel) **Groq veya Gemini API anahtarı** — sesle-komut (STT, `/sesle-dinle`) için
