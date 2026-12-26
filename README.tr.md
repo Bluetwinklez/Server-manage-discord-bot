@@ -12,6 +12,8 @@ Discord.js v14 üzerine kurulu, **100 slash komutlu**, tamamen Türkçe bir topl
 
 ---
 
+`npm run deploy` yalnızca seçilen kapsamdaki komutları değiştirir: `GUILD_ID` varsa o sunucu, yoksa global. Bozuk bir komut varsa hiçbir kayıt isteği gönderilmez.
+
 ## 📚 İçindekiler
 
 - [Öne Çıkan Özellikler](#-öne-çıkan-özellikler)
@@ -78,7 +80,7 @@ Müzik sistemini ana bottan bağımsız çalıştırmak istersen (böylece ana b
 **En kolay yol — kurulum sihirbazı:**
 
 ```bash
-npm install
+npm ci
 npm run setup
 ```
 
